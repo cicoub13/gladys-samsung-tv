@@ -6,6 +6,11 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+### Security
+
+- The Docker image is now based on Alpine 3.25, which fixes the BusyBox and
+  OpenSSL vulnerabilities of the previous base image.
+
 ## [1.1.4] - 2026-11-30
 
 ### Changed
