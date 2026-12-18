@@ -6,6 +6,11 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+### Security
+
+- BusyBox is upgraded in the Docker image, which fixes a heap buffer overflow
+  in `wget` (CVE-2026-124747).
+
 ## [1.1.4] - 2026-11-30
 
 ### Changed

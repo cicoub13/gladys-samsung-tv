@@ -11,7 +11,10 @@
 FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
 
 # dumb-init: handles signals (SIGTERM) correctly for a graceful shutdown.
-RUN apk add --no-cache dumb-init
+# BusyBox is upgraded past the base image's 1.38.0-r9 (CVE-2026-124747) until
+# a node:24-alpine digest ships the fixed package.
+RUN apk add --no-cache dumb-init \
+  && apk upgrade --no-cache busybox busybox-binsh ssl_client
 
 WORKDIR /app
 
