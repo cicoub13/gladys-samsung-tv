@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-18
+
 ### Security
 
 - BusyBox is upgraded in the Docker image, which fixes a heap buffer overflow
