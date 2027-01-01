@@ -6,6 +6,12 @@ follows [Semantic Versioning](https://semver.org/) and the
 
 ## [Unreleased]
 
+## [1.1.6] - 2027-01-01
+
+### Changed
+
+- Maintenance release: dependency and build updates, no functional change.
+
 ## [1.1.5] - 2026-12-18
 
 ### Security
